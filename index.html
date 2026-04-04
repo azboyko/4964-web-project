@@ -1,21 +1,84 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="shortcut icon" href="#" type="image/x-icon">
-    <script src="https://unpkg.com/htmx.org@1.9.10" integrity="sha384-D1Kt99CQMDuVetoL1lrYwg5t+9QdHe7NLX/SoJYkXDFfX37iInKRy5xLSi8nO7UC" crossorigin="anonymous"></script>
-</head>
-<body>
-    <header class="header">
-        <nav data-hx-trigger="load" data-hx-swap="outerHTML" data-hx-get="global.header-nav.partial.html"></nav>
-    </header>
-    <main class="main">
+    <link rel="shortcut icon" href="#" type="image/x-icon" />
+    <script
+      src="https://unpkg.com/htmx.org@1.9.10"
+      integrity="sha384-D1Kt99CQMDuVetoL1lrYwg5t+9QdHe7NLX/SoJYkXDFfX37iInKRy5xLSi8nO7UC"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+
+
+     <header>
+      <ul>
+        <li><a href="">Home</a></li>
+        <li><a href="">Product</a></li>
+        <li><a href="">Pricing</a></li>
+        <li><a href="">About</a></li>
+        <li><a href="">Contact</a></li>
+        <li><a href=""><img src="img/figma-lend.jpg" alt="figma lend"></a></li>
+        <li><a href=""><img src="img/twitter.png" alt="twitter"></a></li>
+        <li><a href=""><img src="img/facebook.png" alt="facebook"></a></li>
+        <li><a href=""><img src="img/linkedin.png" alt="linkedin"></a></li>
+      </ul>
+     </header>
+
+
+     <main>
+
+      <section>
+        <h1>The best products start with Figma</h1>
+        <p>Most calendars are designed for teams. Slate is designed for freelancers</p>
+        <button><a href="pricing.html">Try For Free</a></button>
+      </section>
+
+      <section>
+        <h2>Features</h2>
+        <p>Most calendars are designed for teams. Slate is designed for freelancers</p>
+        <ul>
+          <li>
+            <img src="img/openType.png" alt="opentype">
+            <h4>OpenType features Variable fonts</h4>
+            <p>Slate helps you see how many more days you need to work to reach your financial goal</p>
+          </li>
+          <li>
+            <img src="img/design.png" alt="design">
+            <h4>Design with real data</h4>
+            <p>Slate helps you see how many more days you need to work to reach your financial goal.</p>
+          </li>
+          <li>
+            <img src="img/fastest.png" alt="fastest">
+            <h4>Fastest way to take action </h4>
+            <p>Slate helps you see how many more days you need to work to reach your financial goal.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <video>
+          <source src="video/promo.mp4" />
+        </video>
+      </section>
+
+      <search>
+        <h2>Fastest way to organize</h2>
+        <p>Most calendars are designed for teams. Slate is designed for freelancers</p>
+        <button><a href="pricing.html">Try For Free</a></button>
+        <img src="img/laptop.png" alt="laptop">
+      </search>
+
+      <search>
+        <img src="" alt="">
         
-    </main>
-    <footer class="footer">
-        
-    </footer>
-</body>
+      </search>
+
+
+      
+     </main>
+  </body>
 </html>
